@@ -1,6 +1,6 @@
 <h1>Registro de talleres culturales</h1>
 
-<div>
+<div class="formulario">
   <label>Nombre del taller</label>
   <input type="text" [(ngModel)]="nombre" />
 
@@ -26,7 +26,7 @@
 <h2>Listado de talleres</h2>
 
 @for (t of talleres; track t.id) {
-  <div>
+  <div class="registro">
     <span>{{ t.nombre }}</span>
     <span>{{ t.cupos }} cupos</span>
     <span>{{ t.categoria }}</span>
